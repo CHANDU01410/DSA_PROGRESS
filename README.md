@@ -91,6 +91,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0540-single-element-in-a-sorted-array) |
 | [0904-fruit-into-baskets](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0930-binary-subarrays-with-sum) |
