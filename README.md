@@ -87,6 +87,7 @@
 | [0162-find-peak-element](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0204-count-primes) |
+| [0209-minimum-size-subarray-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0283-move-zeroes) |
@@ -107,6 +108,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0540-single-element-in-a-sorted-array) |
@@ -212,6 +214,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0930-binary-subarrays-with-sum) |
@@ -221,6 +224,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0209-minimum-size-subarray-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/CHANDU01410/DSA_PROGRESS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
